@@ -1,0 +1,24 @@
+project:
+  name: ShebaGo
+  random_state: 42
+data:
+  primary_dataset: learn-abc/banking14-intents-en-bn-banglish
+  secondary_dataset: Badhon/BankChatIntent
+  max_samples: 140000
+  test_size: 0.15
+  validation_size: 0.10
+training:
+  max_features: 100000
+  min_df: 2
+  max_df: 0.995
+  sublinear_tf: true
+  c: 4.0
+  max_iter: 1500
+  confidence_threshold: 0.42
+paths:
+  data_dir: data
+  model_dir: models
+  artifacts_dir: artifacts
+  model_path: models/shebago_model.joblib
+mlflow:
+  experiment_name: ShebaGo-Intent-Classification

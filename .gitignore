@@ -1,0 +1,39 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dataset files
+data/*
+!data/.gitkeep
+
+# Model files
+# models/*
+# !models/.gitkeep
+
+# Generated artifacts
+# artifacts/*
+# !artifacts/.gitkeep
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
+
+# MLflow tracking
+mlruns/
+
+# Jupyter
+.ipynb_checkpoints/
