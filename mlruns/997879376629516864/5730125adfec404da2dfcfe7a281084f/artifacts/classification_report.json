@@ -1,0 +1,87 @@
+{
+  "ACCOUNT_INFO": {
+    "precision": 0.9701670644391408,
+    "recall": 0.9902557856272838,
+    "f1-score": 0.9801084990958409,
+    "support": 821.0
+  },
+  "ATM_SUPPORT": {
+    "precision": 0.9785330948121646,
+    "recall": 0.968141592920354,
+    "f1-score": 0.9733096085409253,
+    "support": 565.0
+  },
+  "CARD_ISSUE": {
+    "precision": 0.9495365602471678,
+    "recall": 0.9664570230607966,
+    "f1-score": 0.957922077922078,
+    "support": 954.0
+  },
+  "CARD_MANAGEMENT": {
+    "precision": 0.9675675675675676,
+    "recall": 0.9763636363636363,
+    "f1-score": 0.971945701357466,
+    "support": 550.0
+  },
+  "CARD_REPLACEMENT": {
+    "precision": 0.9665271966527197,
+    "recall": 0.9685534591194969,
+    "f1-score": 0.9675392670157068,
+    "support": 477.0
+  },
+  "CHECK_BALANCE": {
+    "precision": 0.958963282937365,
+    "recall": 0.9694323144104804,
+    "f1-score": 0.9641693811074918,
+    "support": 458.0
+  },
+  "FAILED_TRANSFER": {
+    "precision": 0.962432915921288,
+    "recall": 0.950530035335689,
+    "f1-score": 0.9564444444444444,
+    "support": 566.0
+  },
+  "FALLBACK": {
+    "precision": 0.9554655870445344,
+    "recall": 0.9645776566757494,
+    "f1-score": 0.96,
+    "support": 734.0
+  },
+  "FEES": {
+    "precision": 0.9943714821763602,
+    "recall": 0.977859778597786,
+    "f1-score": 0.986046511627907,
+    "support": 542.0
+  },
+  "GREETING": {
+    "precision": 0.9822485207100592,
+    "recall": 0.8997289972899729,
+    "f1-score": 0.9391796322489392,
+    "support": 369.0
+  },
+  "MINI_STATEMENT": {
+    "precision": 0.9439252336448598,
+    "recall": 0.9386617100371747,
+    "f1-score": 0.9412861136999068,
+    "support": 538.0
+  },
+  "TRANSFER": {
+    "precision": 0.9781659388646288,
+    "recall": 0.986784140969163,
+    "f1-score": 0.9824561403508771,
+    "support": 454.0
+  },
+  "accuracy": 0.9655663062037564,
+  "macro avg": {
+    "precision": 0.9673253704181546,
+    "recall": 0.9631121775339654,
+    "f1-score": 0.9650339481176319,
+    "support": 7028.0
+  },
+  "weighted avg": {
+    "precision": 0.9657091613872,
+    "recall": 0.9655663062037564,
+    "f1-score": 0.9655025153142983,
+    "support": 7028.0
+  }
+}

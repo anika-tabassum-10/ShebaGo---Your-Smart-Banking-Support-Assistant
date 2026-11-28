@@ -1,0 +1,15 @@
+artifact_uri: file:///content/ShebaGo/mlruns/997879376629516864/4e91a3e95e0d40f59dc486f03aa4ec09/artifacts
+end_time: 1795886156721
+entry_point_name: ''
+experiment_id: '997879376629516864'
+lifecycle_stage: active
+run_id: 4e91a3e95e0d40f59dc486f03aa4ec09
+run_name: baseline
+run_uuid: 4e91a3e95e0d40f59dc486f03aa4ec09
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795886113374
+status: 4
+tags: []
+user_id: root

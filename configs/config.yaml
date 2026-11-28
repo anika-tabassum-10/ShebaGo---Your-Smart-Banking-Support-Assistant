@@ -8,7 +8,7 @@ data:
   test_size: 0.15
   validation_size: 0.10
 training:
-  max_features: 100000
+  max_features: 180000
   min_df: 2
   max_df: 0.995
   sublinear_tf: true
